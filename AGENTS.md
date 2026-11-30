@@ -3,13 +3,14 @@
 This repository implements Google Material Symbols for **Longbridge GPUI Kit**:
 https://github.com/longbridge/gpui-kit.
 
-- The published root library depends on `gpui-kit` from crates.io (0.11) and
+- The published root library depends on `gpui-kit` from crates.io (0.12) and
   must build without any `[patch]`; commit Cargo.lock. The `browser` and `web`
   consumers (`publish = false`) use crates.io `gpui-kit-material` 0.3 and
   `gpui-kit` 0.11.0. Each is a Cargo workspace of its own with its own
   Cargo.lock, so the root can move to a new Kit before Material does (one graph
-  cannot hold two Kit releases). They use this checkout of Symbols (patched over
-  Material's crates.io requirement) and patch `gpui-kit` to gpui-kit-material's
+  cannot hold two Kit releases). Until gpui-kit-material moves to Kit 0.12 they use the
+  published Symbols 0.3 (the last release on Kit 0.11) instead of this checkout,
+  and patch only `gpui-kit` to gpui-kit-material's
   vendored 0.11.0 at a pinned revision, which keeps WASM single-threaded so the
   web build stays on stable.
 - The fonts and SVG pack live in the dependency-free data crates under
