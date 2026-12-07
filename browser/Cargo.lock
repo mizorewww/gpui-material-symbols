@@ -2677,7 +2677,7 @@ dependencies = [
 [[package]]
 name = "gpui-kit"
 version = "0.12.0"
-source = "git+https://github.com/mizorewww/gpui-kit-material?rev=898ae35bde18e759676a06f705c4e38dad79124f#898ae35bde18e759676a06f705c4e38dad79124f"
+source = "git+https://github.com/mizorewww/gpui-kit-material?rev=011f635f1e9bc9d1383d30653a515cb5a1ca09be#011f635f1e9bc9d1383d30653a515cb5a1ca09be"
 dependencies = [
  "gpui-base",
  "gpui-component",
