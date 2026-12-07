@@ -77,7 +77,7 @@ fn main() {
                 cx,
                 |_, cx| cx.new(|_| Showcase),
             )
-            .expect("open showcase window");
+            .detach_and_log_err(cx);
             cx.activate(true);
         });
 }

@@ -2523,6 +2523,8 @@ checksum = "94c4246166376753d28ba209629c4176839820bb8ca4c946dd9c0c2eee565cfc"
 [[package]]
 name = "gpui-material-symbols"
 version = "0.4.0"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "a0f9ba97daea723b5a8a932c420db75b249ae032de23648e62450b6cc22e0e51"
 dependencies = [
  "anyhow",
  "gpui-kit",
