@@ -2501,9 +2501,9 @@ dependencies = [
 
 [[package]]
 name = "gpui-kit-material"
-version = "0.5.0"
+version = "0.5.1"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "9874dc483b229561ebf6195b6ec6b0c795068446ee77ed1dbe6df1d5329ac0ab"
+checksum = "dffcf36f7c7ba67c103829653718a67b2df08714e40a926fa466bc813adbf398"
 dependencies = [
  "gpui-base",
  "gpui-kit",
@@ -6111,7 +6111,7 @@ source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "b8050abb251097357e24aff63ba2c52a6309ecb7d23a5474023df960a02694d8"
 dependencies = [
  "annotate-snippets",
- "base64 0.22.1",
+ "base64 0.23.1",
  "encoding_rs_io",
  "granit-parser",
  "nohash-hasher",
