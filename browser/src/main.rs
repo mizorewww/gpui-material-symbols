@@ -1225,7 +1225,7 @@ fn start(application: Application, setup: impl FnOnce(&mut App) + 'static) {
         gpui_kit::open_window(window_options(cx), cx, |window, cx| {
             cx.new(|cx| Browser::new(window, cx))
         })
-        .expect("open browser window");
+        .detach_and_log_err(cx);
         cx.activate(true);
     });
 }
