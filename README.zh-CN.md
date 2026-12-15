@@ -26,9 +26,9 @@ cargo run --no-default-features --features embed-assets --example export -- home
 ```
 
 库本身直接基于 crates.io 上的 `gpui-kit` 1.0 构建，不需要任何 patch。浏览器和网页版使用 crates.io
-上的 `gpui-kit-material` 0.6 和 `gpui-kit` 0.13.0；在 gpui-kit-material 迁移到 Kit 1.0 之前，它们使用已发布的
-Symbols 0.5（基于 Kit 0.13），而不是本仓库的 Symbols。它们把 `gpui-kit`
-patch 到 gpui-kit-material 在固定修订中 vendored 的同一 0.13.0 源码：其 manifest 让 WebAssembly 保持单线程，
+上的 `gpui-kit-material` 0.7 和 `gpui-kit` 1.0，并用本仓库的 Symbols patch 掉 Material 所需的
+crates.io 版本。它们把 `gpui-kit`
+patch 到 gpui-kit-material 在固定修订中 vendored 的同一 1.0.0 源码：其 manifest 让 WebAssembly 保持单线程，
 而发布版 Kit 以多线程构建 Web 平台，需要 nightly 工具链。
 
 图标浏览器也可以构建为网页版，见 [网页预览说明](docs/web.md)。

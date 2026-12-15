@@ -2,7 +2,7 @@
 
 A native GPUI icon browser for this crate's complete catalog, built with
 components from [`gpui-kit-material`](https://github.com/mizorewww/gpui-kit-material)
-on the same `gpui-pre` backend as Longbridge GPUI Kit. No WebView is used.
+on the same official `gpui` backend as Longbridge GPUI Kit. No WebView is used.
 
 The native executable lives in the `gpui-material-symbols-browser` package
 (`browser/`), a Cargo workspace of its own. Its default `material-browser` feature embeds
