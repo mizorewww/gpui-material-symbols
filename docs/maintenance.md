@@ -35,9 +35,9 @@ and asset-source composition. Record actual results in
 ## Updating Longbridge GPUI Kit
 
 The library depends on `gpui-kit` 1.0 from crates.io; the browser and web
-consumers depend on crates.io `gpui-kit` 0.13.0 and `gpui-kit-material` 0.6, and
-on the published Symbols 0.5 until gpui-kit-material moves to Kit 1.0 (then
-again on this checkout's Symbols). In
+consumers depend on crates.io `gpui-kit` 1.0 and `gpui-kit-material` 0.7, and
+on this checkout's Symbols (on the published Symbols of Material's Kit whenever
+gpui-kit-material lags the root's Kit). In
 this workspace crates.io `gpui-kit` is patched to `vendor/gpui-kit` of
 gpui-kit-material at a pinned revision: the same published source with a
 manifest that keeps WebAssembly single-threaded, so `scripts/build-web.sh`
@@ -52,8 +52,8 @@ backend is official `gpui` 0.3 rather than `gpui-pre`.
 Inspect the Kit APIs this crate uses (`IconNamed`, `component::Icon`, `assets`,
 `application`, `init`, `open_window`), then run the validation commands and
 rebuild the showcase. Neither the root nor the consumers declare a GPUI package of
-their own; the backend comes from Kit (official `gpui` for the root on Kit 1.0, `gpui-pre`
-for the consumers on Kit 0.13). Keep each workspace's `[profile.dev.package.*]` entry
+their own; the backend comes from Kit (official `gpui` 0.3 on Kit 1.0, for the root and
+the consumers alike). Keep each workspace's `[profile.dev.package.*]` entry
 naming that backend. The root symbols library must not depend
 on `gpui-kit-material`: Material itself consumes this library.
 

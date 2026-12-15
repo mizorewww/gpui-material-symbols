@@ -29,10 +29,10 @@ cargo run --no-default-features --features embed-assets --example export -- home
 ```
 
 The library itself builds against `gpui-kit` 1.0 from crates.io with no
-patches. The browser and web consumers take `gpui-kit-material` 0.6 and
-`gpui-kit` 0.13.0 from crates.io; until gpui-kit-material moves to Kit 1.0 they
-use the published Symbols 0.5 (on Kit 0.13) instead of this checkout. They patch
-`gpui-kit` to gpui-kit-material's vendored copy of the same 0.13.0 source at
+patches. The browser and web consumers take `gpui-kit-material` 0.7 and
+`gpui-kit` 1.0 from crates.io, with this checkout's Symbols patched over the
+crates.io copy Material requires. They patch
+`gpui-kit` to gpui-kit-material's vendored copy of the same 1.0.0 source at
 a pinned revision, whose manifest keeps WebAssembly single-threaded: published
 Kit builds its web platform multithreaded, which needs a nightly toolchain.
 
