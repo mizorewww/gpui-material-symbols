@@ -34,9 +34,10 @@ and asset-source composition. Record actual results in
 
 ## Updating Longbridge GPUI Kit
 
-The library depends on `gpui-kit` 0.13 from crates.io; the browser and web
+The library depends on `gpui-kit` 1.0 from crates.io; the browser and web
 consumers depend on crates.io `gpui-kit` 0.13.0 and `gpui-kit-material` 0.6, and
-on this checkout's Symbols. In
+on the published Symbols 0.5 until gpui-kit-material moves to Kit 1.0 (then
+again on this checkout's Symbols). In
 this workspace crates.io `gpui-kit` is patched to `vendor/gpui-kit` of
 gpui-kit-material at a pinned revision: the same published source with a
 manifest that keeps WebAssembly single-threaded, so `scripts/build-web.sh`
@@ -44,15 +45,16 @@ builds on stable. Move that revision together with the Kit version; the
 vendored copy must keep the version crates.io resolves for the patch to apply.
 Drop the patch once published Kit builds its web platform single-threaded by
 default. A new
-Kit minor release (such as 0.10 → 0.11) is a breaking dependency change and needs a new
-minor release of this crate.
+Kit minor release (such as 0.10 → 0.11) or major release (0.13 → 1.0) is a breaking
+dependency change and needs a new minor release of this crate. From Kit 1.0 the default
+backend is official `gpui` 0.3 rather than `gpui-pre`.
 
 Inspect the Kit APIs this crate uses (`IconNamed`, `component::Icon`, `assets`,
 `application`, `init`, `open_window`), then run the validation commands and
-rebuild the showcase. The independent `browser` package and the root
-`showcase-capture` feature pin `gpui-pre`/`gpui-pre-platform` exactly; keep those
-pins equal to the version Kit and `gpui-kit-material` use, or the consumers stop
-resolving or pull in a second backend. The root symbols library must not depend
+rebuild the showcase. Neither the root nor the consumers declare a GPUI package of
+their own; the backend comes from Kit (official `gpui` for the root on Kit 1.0, `gpui-pre`
+for the consumers on Kit 0.13). Keep each workspace's `[profile.dev.package.*]` entry
+naming that backend. The root symbols library must not depend
 on `gpui-kit-material`: Material itself consumes this library.
 
 ## Updating Google assets
