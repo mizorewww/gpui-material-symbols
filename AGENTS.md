@@ -6,12 +6,12 @@ https://github.com/longbridge/gpui-kit.
 - The published root library depends on `gpui-kit` from crates.io (1.0; locked and
   tested at 1.2.0) and must build without any `[patch]`; commit Cargo.lock. The `browser` and `web`
   consumers (`publish = false`) use crates.io `gpui-kit-material` 0.7 and
-  `gpui-kit` 1.0. Each is a Cargo workspace of its own with its own
+  `gpui-kit` 1.2. Each is a Cargo workspace of its own with its own
   Cargo.lock, so the root can move to a new Kit before Material does (one graph
   cannot hold two Kit releases). They normally use this checkout's Symbols
   (patched over the crates.io copy Material requires); while Material lags the
   root's Kit they use the published Symbols of Material's Kit instead. They patch `gpui-kit` to
-  gpui-kit-material's vendored 1.0.0 at a pinned revision, which keeps WASM single-threaded so the
+  gpui-kit-material's vendored 1.2.0 at a pinned revision, which keeps WASM single-threaded so the
   web build stays on stable.
 - The fonts and SVG pack live in the dependency-free data crates under
   `crates/` (crates.io limits each package to 10 MB compressed); keep each
