@@ -28,8 +28,8 @@ cargo run --features showcase --example showcase
 cargo run --no-default-features --features embed-assets --example export -- home rounded > home.svg
 ```
 
-The library itself builds against `gpui-kit` 1.0 from crates.io with no
-patches. The browser and web consumers take `gpui-kit-material` 0.7 and
+The library itself builds against `gpui-kit` 1.0 or any later 1.x release from
+crates.io (its lock file and CI use 1.2.0) with no patches. The browser and web consumers take `gpui-kit-material` 0.7 and
 `gpui-kit` 1.0 from crates.io, with this checkout's Symbols patched over the
 crates.io copy Material requires. They patch
 `gpui-kit` to gpui-kit-material's vendored copy of the same 1.0.0 source at
@@ -99,8 +99,8 @@ SVG icon.
 gpui-material-symbols = "0.6"
 ```
 
-The crate supports [`gpui-kit`](https://crates.io/crates/gpui-kit) 1.0 from
-crates.io and re-exports that exact Kit as `gpui_material_symbols::kit`. Using
+The crate supports [`gpui-kit`](https://crates.io/crates/gpui-kit) 1.0 and
+later 1.x releases (tested with 1.2.0) from crates.io and re-exports that exact Kit as `gpui_material_symbols::kit`. Using
 the re-export keeps the types consistent; you do not need to declare GPUI
 yourself. If your application patches `gpui-kit` (for example to Kit's Git
 `main`), patch the crates.io source too so that both resolve to one Kit.
