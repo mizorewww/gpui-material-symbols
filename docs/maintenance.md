@@ -34,7 +34,7 @@ and asset-source composition. Record actual results in
 
 ## Updating Longbridge GPUI Kit
 
-The library depends on `gpui-kit` 1.0 from crates.io; the browser and web
+The library depends on `gpui-kit` 1.0 from crates.io (locked and tested at 1.2.0); the browser and web
 consumers depend on crates.io `gpui-kit` 1.0 and `gpui-kit-material` 0.7, and
 on this checkout's Symbols (on the published Symbols of Material's Kit whenever
 gpui-kit-material lags the root's Kit). In
@@ -46,7 +46,9 @@ vendored copy must keep the version crates.io resolves for the patch to apply.
 Drop the patch once published Kit builds its web platform single-threaded by
 default. A new
 Kit minor release (such as 0.10 → 0.11) or major release (0.13 → 1.0) is a breaking
-dependency change and needs a new minor release of this crate. From Kit 1.0 the default
+dependency change and needs a new minor release of this crate. A 1.x minor release
+(such as 1.0 → 1.2) is compatible under Cargo's rules: the requirement stays at 1.0, the
+lock file moves, and this crate takes a patch release. From Kit 1.0 the default
 backend is official `gpui` 0.3 rather than `gpui-pre`.
 
 Inspect the Kit APIs this crate uses (`IconNamed`, `component::Icon`, `assets`,

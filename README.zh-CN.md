@@ -25,7 +25,7 @@ cargo run --features showcase --example showcase
 cargo run --no-default-features --features embed-assets --example export -- home rounded > home.svg
 ```
 
-库本身直接基于 crates.io 上的 `gpui-kit` 1.0 构建，不需要任何 patch。浏览器和网页版使用 crates.io
+库本身直接基于 crates.io 上的 `gpui-kit` 1.0 及之后的 1.x 版本构建（lock 文件和 CI 使用 1.2.0），不需要任何 patch。浏览器和网页版使用 crates.io
 上的 `gpui-kit-material` 0.7 和 `gpui-kit` 1.0，并用本仓库的 Symbols patch 掉 Material 所需的
 crates.io 版本。它们把 `gpui-kit`
 patch 到 gpui-kit-material 在固定修订中 vendored 的同一 1.0.0 源码：其 manifest 让 WebAssembly 保持单线程，
@@ -89,7 +89,7 @@ Kit `Button` 中的三种风格、连续变化的填充轴，以及内嵌 SVG �
 gpui-material-symbols = "0.6"
 ```
 
-本库支持 crates.io 上的 [`gpui-kit`](https://crates.io/crates/gpui-kit) 1.0，并以
+本库支持 crates.io 上的 [`gpui-kit`](https://crates.io/crates/gpui-kit) 1.0 及之后的 1.x 版本（已用 1.2.0 测试），并以
 `gpui_material_symbols::kit` 重新导出同一个 Kit。使用这个导出可以保证类型一致，应用无需单独声明 GPUI。
 如果应用对 `gpui-kit` 打了 patch（例如改用 Kit 的 Git `main`），请同时 patch crates.io 来源，
 让两者解析为同一个 Kit。

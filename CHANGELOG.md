@@ -3,6 +3,15 @@
 All notable changes to `gpui-material-symbols` and its data crates are
 recorded here. The project follows [Semantic Versioning](https://semver.org/).
 
+## 0.6.1 — 2026-12-28
+
+- Longbridge GPUI Kit 1.2: built and tested against `gpui-kit` 1.2.0 (GPUI
+  Fast 0.1.25; official `gpui` stays at 0.3.0). Kit 1.2 is compatible with
+  1.0 under Cargo's rules, so the `gpui-kit` requirement stays at 1.0 and
+  applications on Kit 1.0 or 1.1 are not forced to upgrade. No source
+  changes were needed; the catalog, assets and the crate's own API are
+  unchanged; the data crates stay at 0.1.0.
+
 ## 0.6.0 — 2026-12-15
 
 - Longbridge GPUI Kit 1.0: the `gpui-kit` feature now depends on `gpui-kit`

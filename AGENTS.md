@@ -3,8 +3,8 @@
 This repository implements Google Material Symbols for **Longbridge GPUI Kit**:
 https://github.com/longbridge/gpui-kit.
 
-- The published root library depends on `gpui-kit` from crates.io (1.0) and
-  must build without any `[patch]`; commit Cargo.lock. The `browser` and `web`
+- The published root library depends on `gpui-kit` from crates.io (1.0; locked and
+  tested at 1.2.0) and must build without any `[patch]`; commit Cargo.lock. The `browser` and `web`
   consumers (`publish = false`) use crates.io `gpui-kit-material` 0.7 and
   `gpui-kit` 1.0. Each is a Cargo workspace of its own with its own
   Cargo.lock, so the root can move to a new Kit before Material does (one graph
