@@ -35,7 +35,7 @@ and asset-source composition. Record actual results in
 ## Updating Longbridge GPUI Kit
 
 The library depends on `gpui-kit` 1.0 from crates.io (locked and tested at 1.2.0); the browser and web
-consumers depend on crates.io `gpui-kit` 1.0 and `gpui-kit-material` 0.7, and
+consumers depend on crates.io `gpui-kit` 1.2 and `gpui-kit-material` 0.7, and
 on this checkout's Symbols (on the published Symbols of Material's Kit whenever
 gpui-kit-material lags the root's Kit). In
 this workspace crates.io `gpui-kit` is patched to `vendor/gpui-kit` of
